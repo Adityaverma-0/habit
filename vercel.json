@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "rewrites": [
     { "source": "/runtime-config.json", "destination": "/api/runtime-config" },
     { "source": "/app", "destination": "/index.html" },
