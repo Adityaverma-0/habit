@@ -4,9 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Habit Tracker</title>
-<style>html.cloud-booting #app{visibility:hidden}#cloudBoot{display:none}html.cloud-booting #cloudBoot{position:fixed;inset:0;display:grid;place-items:center;background:#080a0f;color:#f2f4f8;z-index:200;font:14px system-ui,sans-serif}</style>
-<script>document.documentElement.classList.add('cloud-booting')</script>
-<script>/* Failsafe: never leave the loading overlay up forever if cloud startup stalls. */setTimeout(function(){document.documentElement.classList.remove('cloud-booting')},8000)</script>
 <script>
 try {
   const root = document.documentElement;
@@ -22,7 +19,6 @@ try {
 <link rel="stylesheet" href="/src/styles.css">
 </head>
 <body>
-<div id="cloudBoot" role="status">Loading your Habit Tracker…</div>
 <div id="app">
   <header>
     <div class="brand"><h1>Habit Tracker</h1><span class="sub">Consistency wins</span></div>

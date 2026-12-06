@@ -608,7 +608,6 @@ async function initialize(){
     charts=createCharts({css,warn:storageWarning});charts.rebuild();populateDateSelectors();updateCalendar();
   }catch(error){storageWarning(`Startup could not finish: ${error.message}`);try{loadSavedData();charts=createCharts({css,warn:storageWarning});charts.rebuild();populateDateSelectors();updateCalendar()}catch{}}
   finally{
-    document.documentElement.classList.remove('cloud-booting');
     if(location.pathname==='/signin'||new URLSearchParams(location.search).has('account'))openAccountDialog();
   }
 }
